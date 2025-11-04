@@ -1,24 +1,112 @@
-# Compiled class file
+# ========================
+# Java / Spring Boot (Maven)
+# ========================
 *.class
-
-# Log file
-*.log
-
-# BlueJ files
-*.ctxt
-
-# Mobile Tools for Java (J2ME)
-.mtj.tmp/
-
-# Package Files #
 *.jar
 *.war
-*.nar
 *.ear
-*.zip
-*.tar.gz
-*.rar
+*.log
 
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
+# Exclude generated build directories
+/target/
+/out/
+
+# Exclude temporary files
+*.iml
+*.ipr
+*.iws
+*.swp
+*.swo
+*.bak
+*.tmp
+*.orig
+
+# ========================
+# IDEs
+# ========================
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+out/
+
+# Eclipse
+.project
+.classpath
+.settings/
+bin/
+
+# VS Code
+.vscode/
+
+# NetBeans
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# ========================
+# OS Files
+# ========================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+*.lnk
+
+# ========================
+# Environment & Config
+# ========================
+.env
+*.env
+.env.*
+*.properties.local
+*.yml.local
+
+# ========================
+# Docker
+# ========================
+*.pid
+*.seed
+docker-compose.override.yml
+docker-compose.dev.yml
+.docker/
+.dockerignore
+
+# ========================
+# Logs and Temp Files
+# ========================
+logs/
+*.log
+*.out
+tmp/
+temp/
 hs_err_pid*
 replay_pid*
+
+# ========================
+# Maven
+# ========================
+.mvn/
+!mvnw
+!mvnw.cmd
+
+# ========================
+# Test Reports
+# ========================
+/test-output/
+/surefire-reports/
+/jacoco.exec
+/target/surefire-reports/
+
+# ========================
+# Misc
+# ========================
+*.ctxt
+*.db
+*.h2.db
+*.mv.db
+*.sqlite
+*.log
